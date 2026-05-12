@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# Model Checkpoints
+checkpoints/*.pth
+checkpoints/*.pt
+
+# Dataset
+datasets/raw/
+datasets/processed/
+
+# Outputs
+outputs/
+
+# TensorBoard
+runs/
+
+# Environment Variables
+.env
+
+# System Files
+.DS_Store
+Thumbs.db
